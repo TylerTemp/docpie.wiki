@@ -2,6 +2,7 @@
     *   [[Quick Start]]
     *   [[Install]]
     *   [[Usage Format]]
+    *   [[Basic APIs]]
 *   Advanced Usage
 
 *   基本用法
