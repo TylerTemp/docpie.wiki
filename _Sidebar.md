@@ -2,6 +2,7 @@
     *   [[Quick Start]]
     *   [[Install]]
     *   [[Usage Format]]
+    *   [[Options Format]]
     *   [[Basic APIs]]
 *   Advanced Usage
 
