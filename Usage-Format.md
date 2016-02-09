@@ -161,7 +161,7 @@ left is repeatable.
 
     Usage: cp <source>... <target> <logfile>
 
-[online demo >>](/try/?http://docpie.comes.today/try/?doc=Usage%3A+cp+%3Csource%3E...+%3Ctarget%3E+%3Clogfile%3E&argv=a.txt+b.txt+c.txt+~%2FDocuments%2F+-&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+cp+%3Csource%3E...+%3Ctarget%3E+%3Clogfile%3E&argv=a.txt+b.txt+c.txt+~%2FDocuments%2F+-&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
 
 Note `...` only effect the one left element/group. Which means
 
