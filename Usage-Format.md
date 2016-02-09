@@ -3,7 +3,7 @@
     *   [\<argument\> ARGUMENT](#argument-argument)
     *   [-o --option](#-o---option)
     *   [command](#command)
-    *   [\[Optional Element(s)\]](optional-elements)
+    *   [\[Optional Element(s)\]](#optional-elements)
     *   [(Required Elements)](#required-elements)
     *   [this | or | that](#this--or--that)
     *   [element...](#element)
