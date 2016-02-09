@@ -1,15 +1,15 @@
-*   Summary
-*   Element Rules
-    *   \<argument\> ARGUMENT
-    *   -o --option
-    *   command
-    *   [Optional Element(s)]
-    *   (Required Elements)
-    *   this | or | that
-    *   element...
-    *   [options]
-    *   --
-*   Tips
+*   [Summary](#summary)
+*   [Element Rules](#element-rules)
+    *   [\<argument\> ARGUMENT](#argument-argument)
+    *   [-o --option](#-o---option)
+    *   [command](#command)
+    *   [\[Optional Element(s)\]](optional-elements)
+    *   [(Required Elements)](#required-elements)
+    *   [this | or | that](#this--or--that)
+    *   [element...](#element)
+    *   [\[options\]](#options)
+    *   [--](#--)
+*   [Tips](#tips)
 
 
 
@@ -230,7 +230,7 @@ print(docpie('''Usage: prog -abc''', ['prog', '-a', '-bc']))
 # {'--': False, '-a': True, '-b': True, '-c': True}
 ```
 
-[try it now \>\>](http://docpie.comes.today/try/?doc=Usage%3A+prog+-abc&argv=-a+-bc&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A+prog+-abc&argv=-a+-bc&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
 
 2\. You can also write short option and its value together
 
@@ -247,7 +247,7 @@ print(docpie(__doc__, ['prog', '-abc']))
 # {'--': False, '-a': 'bc'}
 ```
 
-[try it now \>\>](http://docpie.comes.today/try/?doc=Usage%3A%0D%0A++prog+%5Boptions%5D%0D%0A%0D%0AOptions%3A%0D%0A++-a+%3Cvalue%3E++-a+expects+one+value&argv=-abc&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A%0D%0A++prog+%5Boptions%5D%0D%0A%0D%0AOptions%3A%0D%0A++-a+%3Cvalue%3E++-a+expects+one+value&argv=-abc&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
 
 3\. If your pattern allows to match argument-less option (a flag) several
 times:
