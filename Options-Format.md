@@ -42,7 +42,7 @@ For newline description, indent 2 more spaces for each line.
 ## Define Default Value
 
 For options that accept argument(s), you can specify a default value.
-To do so, first write `[default:`, and a space` `),
+To do it, first write `[default:`, and a space` `,
 followed by your default value, and ends with `]`. The whole
 block looks like `[default: <your-default-value>]`.
 Put this block to the end of your description.
