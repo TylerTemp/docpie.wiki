@@ -1,4 +1,9 @@
 *   Basic Usage
-    *   [quick start](https://github.com/TylerTemp/docpie/wiki/Quick-Start)
-    *   [install](https://github.com/TylerTemp/docpie/wiki/Install)
+    *   [[Quick Start]]
+    *   [[Install]]
+    *   [[Usage Format]]
 *   Advanced Usage
+
+*   基本用法
+    *   [[快速开始]]
+    *   [[安装]]
