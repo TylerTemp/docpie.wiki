@@ -1,3 +1,5 @@
+## Summary
+
 `Options` defines several options which can be used
 in your `[options]` "Usage" shortcut.
 
@@ -9,7 +11,21 @@ end of the help message. In "`Options`" you can define
 * the description of a option, and
 * whether a option expects argument and it's default value.
 
+A quick example:
+
+```
+Usage:
+    program [options] <arg>
+
+Options:
+    -h, --help            print help message
+    --version             print version of this program
+    -v, --verbose         print more information when running
+    -i, --input=<file>    input file
+```
+
 ## Define Synonymous & Argument
+
 Different synonymous option should be separated an optional
 comma, and one space.
 
@@ -17,7 +33,7 @@ comma, and one space.
     -v --version      # without comma
 
 Use one space to separate the option and the argument. For long option,
-`=`(equal) is recommanded. argument follows the same rules
+`=`(equal) is recommended. argument follows the same rules
 of "Argument" in "Usage".
 
     -r <file> --read <file>     # without `=`
@@ -37,7 +53,6 @@ For newline description, indent 2 more spaces for each line.
             create one if not exists    # Good, keep the indent
             raise RuntimeError if fails to create
             raise IOError if fails to write
-
 
 ## Define Default Value
 

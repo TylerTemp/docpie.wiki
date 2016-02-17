@@ -25,7 +25,7 @@ A one usage pattern example may look like:
 
     Usage: my_program
 
-[online demo >>](http://docpie.fake.today/try/?doc=Usage%3A+my_program%0D%0A%0D%0A%0D%0AThis+program+accepts+no+argument.&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+my_program%0D%0A%0D%0A%0D%0AThis+program+accepts+no+argument.&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
 
 A multi usage patterns example may look like:
 
@@ -35,7 +35,7 @@ A multi usage patterns example may look like:
         my_program [options] (--either-this | --or-that)
         my_program [options] <repeatable-arg>...
 
-[try it >>](http://docpie.fake.today/try/?doc=Usage%3A+my_program%0D%0A%0D%0A%0D%0AThis+program+accepts+no+argument.&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[try it >>](http://docpie.comes.today/try/?doc=Usage%3A+my_program%0D%0A%0D%0A%0D%0AThis+program+accepts+no+argument.&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
 
 When one usage pattern goes too long you can separate into several lines, but the following lines need to indent more:
 
@@ -268,7 +268,7 @@ collected into a list:
     Usage: program.py <file> <file> --path=<path>...
 
 
-[try it now \>\>](http://docpie.comes.today/try/?doc=Usage%3A+program.py+%3Cfile%3E+%3Cfile%3E+--path%3D%3Cpath%3E...&argv=file1+file2+--path+.%2Fhere+.%2Fthere&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A+program.py+%3Cfile%3E+%3Cfile%3E+--path%3D%3Cpath%3E...&argv=file1+file2+--path+.%2Fhere+.%2Fthere&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
 
 (It's strongly suggested to specify it in "Options")
 
@@ -281,7 +281,7 @@ write in this way:
     Usage: program.py <file> <file> (--path=<path>)...
 
 
-[try it now \>\>](http://docpie.comes.today/try/?doc=Usage%3A+program.py+%3Cfile%3E+%3Cfile%3E+%28--path%3D%3Cpath%3E%29...&argv=file1+file2+--path%3D.%2Fhere+--path%3D.%2Fthere&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A+program.py+%3Cfile%3E+%3Cfile%3E+%28--path%3D%3Cpath%3E%29...&argv=file1+file2+--path%3D.%2Fhere+--path%3D.%2Fthere&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
 
 Then it can match
 `program.py file1 file2 --path=./here --path=./there` with the same

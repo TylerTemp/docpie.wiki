@@ -1,11 +1,20 @@
 ```python
 from docpie import docpie
-docpie(doc, argv=None, help=True, version=None, ...)
+docpie(doc, argv=None, help=True, version=None, ...,
+       name=None, ...)
 ```
 
-For basic usage, `docpie` accepts one required argument and three optional arguments.
+For basic usage, `docpie` accepts one required argument and three optional arguments, and one optional key-word argument.
 
-## doc
+*   `doc`: the help message you defined
+*   `help`: let `docpie` print then help message
+    when receiving `-h` & `--help` command
+*   `version`: let `docpie` print the version of your program
+    when receiving `-v` & `--version` command
+*    `name`: specify the executable program name in your usage pattern
+
+doc
+----
 
 type: `str`; required
 
@@ -29,9 +38,10 @@ from docpie import docpie
 print(docpie(__doc__))
 ```
 
-[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A+my_program.py+%5B-hso+FILE%5D+%5B--quiet+%7C+--verbose%5D+%5BINPUT+...%5D%0D%0A%0D%0AOptions%3A%0D%0A+-h+--help++++show+this%0D%0A+-s+--sorted++sorted+output%0D%0A+-o+FILE++++++specify+output+file+%5Bdefault%3A+.%2Ftest.txt%5D%0D%0A+--quiet++++++print+less+text%0D%0A+--verbose++++print+more+text&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A+prog+-h+%7C+--help%0D%0A%0D%0AThis+will+match+%60-h%60%2C+%60--help%60+first.+Note+%60-whatever%60+contains+%60-h%60&argv=-whatever&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
 
-## argv
+argv
+----
 
 type: sequence; default: `None`
 
@@ -53,7 +63,8 @@ prog --config="/path/to/my config.json"
 ['prog', '--config=/path/to/my config.json']
 ```
 
-## help
+help
+----
 
 type: `bool`; default: `True`
 
@@ -61,11 +72,13 @@ type: `bool`; default: `True`
 
 When it's set to `True`, `-h` will print "Usage" and "Option"
 sections you defined, then exit; `--help` will print the whole
-`doc`'s value and exit. set `help=False` if you want to
+value of `doc` and exit. set `help=False` if you want to
 handle it by yourself.
 
 See "Advanced Usage" if you want to customize the
 behavior.
+
+[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A+prog+-h+%7C+--help%0D%0A%0D%0A%60-whatever%60+will+give+you+an+error+when+%60help%3DFalse%60&argv=-whatever&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
 
 ## version
 
@@ -78,9 +91,38 @@ it's not `None`, `docpie` will handle `-v` /
 See "Advanced Usage" if you want to customize the
 behavior.
 
+[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A+prog+--version+%7C+-v%0D%0A%0D%0A%60docpie%60+will+handle+%60-v%60+and+%60--version%60.+Note+%60-whatever%60+contains+%60-v%60&argv=-whatever&help=on&version=0.0.1&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+
+name
+----
+
+type: `str`; default: `None`
+
+`name` specifies the executable name in your `Usage` patterns.
+
+By default, `docpie` will drop the first element in your `Usage` pattern.
+Thought it's not recommended: you can specifies the real program name
+by passing `name` argument.
+
+(Note: always pass this argument as key-word argument)
+
+```python
+"""
+Usage:
+    make.py --config
+    make.py clear
+    sudo make.py install
+"""
+
+from docpie import docpie
+print(docpie(__doc__, name="make.py"))
+```
+
+[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A%0D%0A++++make.py+--config%0D%0A++++make.py+clear%0D%0A++++sudo+make.py+install&argv=clear&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&name=make.py)
+
 -----------------------------------------------------
 
-That's all you need to know to use `docpie`. Now you're good to go!
+That's all you need to know about `docpie`. Now you're good to go!
 
 Don't read the following content before you start using it. It will only make things complex!
 
