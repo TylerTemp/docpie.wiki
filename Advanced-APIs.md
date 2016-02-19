@@ -43,7 +43,7 @@ print(docpie('Usage: prog <file>'), ['prog', '--', '--test'])
 
 type: `bool`; default: `False`
 
-If set to `True`, any
+If it's set to `True`, any
 elements after the first positional elements in `argv` will be
 interpreted as positional argument.
 
@@ -82,9 +82,9 @@ type: `bool`; default: `False`
 **Note**:
 
 1. You may not need this argument when you follow the POSIX standard
-2. This argument only affect `option`
+2. This argument only affects `option`
 
-When set to `True`, `docpie` will not add options that never appeared in `argv`. Consider the following situation:
+When it's set to `True`, `docpie` will not add options that never appeared in `argv`. Consider the following situation:
 
 ```
 Usage: prog [options]

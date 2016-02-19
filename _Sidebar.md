@@ -18,7 +18,17 @@
     *   remove not-appeared options
     *   `[options]` placeholder
 *   [[Docpie]]
+    *   attributes
+    *   change config
+    *   change section title
+    *   serialization and JSONlization
+    *   preview
 *   [[Auto Handler]]
+
+**More**
+
+*   [[Experimental APIs]]
+*   [[Why docpie]]?
 
 基本用法
 
