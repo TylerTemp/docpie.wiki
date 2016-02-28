@@ -135,7 +135,7 @@ will be parsed as
 ```
 Usage:
     prog [-h] cmd1
-    prog [-d | --debug | -o<file> | --output=<file>] cmd2
+    prog [-d | --debug] [-o<file> | --output=<file>] cmd2
 ```
 
 For `[options]`, the prefix should *NOT* contain any spaces.
