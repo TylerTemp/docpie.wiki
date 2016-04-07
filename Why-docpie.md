@@ -33,11 +33,11 @@ In contrast with `docopt`, `docpie` can
        print(docpie(__doc__))
     except BaseException as e:
        print(e)
-   ```
+    ```
 
     output：
 
-    ```python
+    ```
     $ python mycopy.py ./docpie/*.py ./docpie/test/*.py ~/my_project
     ---- docopt ----
     Usage: mycopy.py <source_file>... <target_directory>
@@ -45,7 +45,7 @@ In contrast with `docopt`, `docpie` can
     {'--': False,
      '<source_file>': ['./docpie/setup.py', './docpie/test/*.py'],
      '<target_directory>': '/Users/tyler/my_project'}
-     ```
+    ```
 
     [oneline demo \>\>][mycopy_py]
 
@@ -73,7 +73,7 @@ In contrast with `docopt`, `docpie` can
         $ sudo python myscript.py make install
     """
     from docpie import docpie
-    print(docpie(__doc__), name='myscript.py')
+    print(docpie(__doc__, name='myscript.py'))
     ```
 
     [oneline demo \>\>][myscript_py]

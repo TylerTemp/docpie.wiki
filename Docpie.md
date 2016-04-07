@@ -192,23 +192,25 @@ from docpie import Docpie
 
 pie = None
 
-if os.path.exists('myscript.docpie.pickle'):
+try:
     with open('myscript.docpie.pickle', 'rb') as pkf:
-        try:
-            pie = pickle.load(pkf)
-        except BaseException:
-            pass
+        pie = pickle.load(pkf)
+except BaseException:
+    pass
 
-if pie is None and os.path.exists('myscript.docpie.json'):
-    # omit `encoding` if you're using python2
-    with open('myscript.docpie.json', 'r', encoding='utf-8') as jsf:
-        try:
+if pie is None:
+    try:
+        # omit `encoding` if you're using python2
+        with open('myscript.docpie.json', 'r', encoding='utf-8') as jsf:
             pie = Docpie.convert_2_docpie(json.load(jsf))
-        except BaseException:
-            pie = Docpie(__doc__)
-        else:
-            # set extra if you have changed `extra` before
-            pie.set_config(extra={})
+    except BaseException:
+        pass
+    else:
+        # set extra if you have changed `extra` before
+        pie.set_config(extra={})
+
+if pie is None:
+    pie = Docpie(__doc__)
 
 print(pie.docpie())
 ```
