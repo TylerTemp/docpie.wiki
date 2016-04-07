@@ -70,7 +70,7 @@ print(docpie(__doc__, optionsfirst=True))
 #  '<options>': ['-v', 'a.txt', '/tmp']}
 ```
 
-[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A+sudo+%5B-v%5D+%5B%3Ccommand%3E%5D+%5B%3Coptions%3E...%5D%0D%0A%0D%0AAny+element+in+argv+after+first+non-option+will+be+parsed+as+command%2Fargument.&argv=-v+cp+-v+a.txt+%2Ftmp&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&name=sudo&optionsfirst=on)
+[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A+sudo+%5B-v%5D+%5B%3Ccommand%3E%5D+%5B%3Coptions%3E...%5D\n\nAny+element+in+argv+after+first+non-option+will+be+parsed+as+command%2Fargument.&argv=-v+cp+-v+a.txt+%2Ftmp&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&optionsfirst=on&replace=on)
 
 It's useful when you need to dispatch your program with others.
 See [example-get](https://github.com/TylerTemp/docpie/tree/master/docpie/example/git)

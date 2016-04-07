@@ -5,24 +5,11 @@
 *   [[Usage Format]]
 *   [[Options Format]]
 *   [[Basic APIs]]
-    *   help message
-    *   -h/--help automatic handling
-    *   -v/--version automatic handling
-    *   specify program's name
 
 **Advanced Usage**
 
 *   [[Advanced APIs]]
-    *   handling `--`
-    *   wrap another program
-    *   remove not-appeared options
-    *   `[options]` placeholder
 *   [[Docpie]]
-    *   attributes
-    *   change config
-    *   change section title
-    *   serialization and JSONlization
-    *   preview
 *   [[Auto Handler]]
 
 **More**

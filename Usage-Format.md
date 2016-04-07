@@ -25,7 +25,7 @@ A one usage pattern example may look like:
 
     Usage: my_program
 
-[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+my_program%0D%0A%0D%0A%0D%0AThis+program+accepts+no+argument.&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+my_program\n\n\nThis+program+accepts+no+argument.&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
 
 A multi usage patterns example may look like:
 
@@ -35,7 +35,7 @@ A multi usage patterns example may look like:
         my_program [options] (--either-this | --or-that)
         my_program [options] <repeatable-arg>...
 
-[try it >>](http://docpie.comes.today/try/?doc=Usage%3A+my_program%0D%0A%0D%0A%0D%0AThis+program+accepts+no+argument.&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[try it >>](http://docpie.comes.today/try/?doc=Usage%3A+my_program\n\n\nThis+program+accepts+no+argument.&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
 
 When one usage pattern goes too long you can separate into several lines, but the following lines need to indent more:
 
@@ -66,7 +66,7 @@ format rules are as follow.
     Usage: my_program <input> <output>
            my_program INPUT OUTPUT
 
-[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+pie.py+%3Cinput%3E+%3Coutput%3E%0D%0A+++++++pie.py+INPUT+OUTPUT%0D%0A%0D%0AExample%3A%0D%0A++++pie.py+%2Ftmp%2Fin.txt+%2Ftmp%2Fout.txt&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+pie.py+%3Cinput%3E+%3Coutput%3E\n+++++++pie.py+INPUT+OUTPUT\n\nExample%3A%0D%0A++++pie.py+%2Ftmp%2Fin.txt+%2Ftmp%2Fout.txt&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
 
 ### -o --option
 
@@ -96,7 +96,7 @@ Any other words that do not in the format of `Argument` &
 
     Usage: get help pull
 
-[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+get+help+pull%0D%0A%0D%0A%0D%0AThis+program+only+accepts+%60help+pull%60&argv=help+pull&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+get+help+pull\n\n%0D%0AThis+program+only+accepts+%60help+pull%60&argv=help+pull&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
 
 ### \[Optional Element(s)\]
 
@@ -106,7 +106,7 @@ or not.
 
     Usage: my_program [command --option ARGUMENT]
 
-[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+pie.py+%5Bcommand+--option+ARGUMENT%5D%0D%0A%0D%0A%0D%0AThis+is+equal+to+%60%5Bcommand%5D+%5B--option%5D+%5BARGUMENT%5D%60&argv=command+--option+all&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+pie.py+%5Bcommand+--option+ARGUMENT%5D\n\n\nThis+is+equal+to+%60%5Bcommand%5D+%5B--option%5D+%5BARGUMENT%5D%60&argv=command+--option+all&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
 
 is equal to
 
@@ -129,14 +129,14 @@ which are nested in `[]`
 
     Usage: my_program (--this [<arg>] | --that)
 
-[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+pie.py+%28--this+%5B%3Carg%3E%5D+%7C+--that%29%0D%0A%0D%0A%0D%0AExample%3A%0D%0A++++pie.py+--this%0D%0A++++pie.py+--this+element%0D%0A++++pie.py+--that&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+pie.py+%28--this+%5B%3Carg%3E%5D+%7C+--that%29\n\n\nExample%3A\n++++pie.py+--this\n++++pie.py+--this+element\n++++pie.py+--that&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
 
 You can nest `()` in a `[]` so when one element
 appears, others must appear together.
 
     Usage: my_program [(command --option ARGUMENT)]
 
-[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+my_program+%5B%28command+--option+ARGUMENT%29%5D%0D%0A%0D%0AThese+3+elements+must+all+appear+or+be+omitted.&argv=command+--option+arg&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+my_program+%5B%28command+--option+ARGUMENT%29%5D\n\nThese+3+elements+must+all+appear+or+be+omitted.&argv=command+--option+arg&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
 
 ### this | or | that
 
@@ -146,7 +146,7 @@ if any case is optional.
 
     Usage: rank (--first | --second | --third)
 
-[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+pie.py+%28--first+%7C+--second+%7C+--third%29%0D%0A%0D%0AExample%3A%0D%0A++++pie.py+--first%0D%0A++++pie.py+--second%0D%0A++++pie.py+--third%0D%0A&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+pie.py+%28--first+%7C+--second+%7C+--third%29%0D%0A\nExample%3A\n++++pie.py+--first\n++++pie.py+--second\n++++pie.py+--third\n&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
 
 You can also group duplicated elements, they'll be counted when matching.
 
@@ -168,7 +168,7 @@ Note `...` only effect the one left element/group. Which means
     Usage: my_program -a<arg>...
            my_program --all=<arg>...
 
-[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+pie.py+-a%3Carg%3E...%0D%0A+++++++pie.py+--all%3D%3Carg%3E...%0D%0A%0D%0AExample%3A%0D%0A++++pie.py+-a+1+2+3%0D%0A++++pid.py+--all+1+2+3&argv=-a+1+2+3+4+5&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+pie.py+-a%3Carg%3E...\n+++++++pie.py+--all%3D%3Carg%3E...\n\nExample%3A\n++++pie.py+-a+1+2+3\n++++pid.py+--all+1+2+3&argv=-a+1+2+3+4+5&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
 
 indicates that `Option(-a)` expects repeatable `Argument(<arg>)`.
 So does `Option(--all)`. It can match `-a 1 2 3`. But
@@ -176,7 +176,7 @@ So does `Option(--all)`. It can match `-a 1 2 3`. But
     Usage: my_program (-a<arg>)...
            my_program (--all=<arg>)...
 
-[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+pie.py+%28-a%3Carg%3E%29...%0D%0A+++++++pie.py+%28--all%3D%3Carg%3E%29...%0D%0A%0D%0AExample%3A%0D%0A++++pie.py+-a+1+-a+2++-a+3%0D%0A++++pie.py+--all%3D1+--all%3D2+--all%3D3&argv=--all%3D1+--all+2+--all%3D3&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A+pie.py+%28-a%3Carg%3E%29...\n+++++++pie.py+%28--all%3D%3Carg%3E%29...\n\nExample%3A\n++++pie.py+-a+1+-a+2++-a+3\n++++pie.py+--all%3D1+--all%3D2+--all%3D3&argv=--all%3D1+--all+2+--all%3D3&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
 
 means that `Option(-a)` & `Option(--all)` themselve
 are repeatable. It can match `--all=1 --all=2 --all=3`
@@ -195,7 +195,7 @@ all optional options. More details are in the next section.
       --reload     reload the config file
       --restart    restart the service
 
-[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A%0D%0A++program+%5Boptions%5D+now%0D%0A%0D%0AOptions%3A%0D%0A++--terminate++terminate+the+daemon+process%0D%0A++--reload+++++reload+the+config+file%0D%0A++--restart++++restart+the+service&argv=--reload+--restart+now&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[online demo >>](http://docpie.comes.today/try/?doc=Usage%3A\n++program+%5Boptions%5D+now\n\nOptions%3A\n++--terminate++terminate+the+daemon+process\n++--reload+++++reload+the+config+file\n++--restart++++restart+the+service&argv=--reload+--restart+now&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
 
 is equal to
 
@@ -247,7 +247,7 @@ print(docpie(__doc__, ['prog', '-abc']))
 # {'--': False, '-a': 'bc'}
 ```
 
-[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A%0D%0A++prog+%5Boptions%5D%0D%0A%0D%0AOptions%3A%0D%0A++-a+%3Cvalue%3E++-a+expects+one+value&argv=-abc&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A\n++prog+%5Boptions%5D\n\nOptions%3A\n++-a+%3Cvalue%3E++-a+expects+one+value&argv=-abc&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
 
 3\. If your pattern allows to match argument-less option (a flag) several
 times:
@@ -255,7 +255,7 @@ times:
     Usage: my_program.py [-v | -vv | -vvv]
 
 
-[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A+pie.py+%28-vvv+%7C+-vv+%7C+-v%29%0D%0A%0D%0AExample%3A%0D%0A++++pie.py+-v+-vv%0D%0A++++pie.py+-v+-v%0D%0A++++pie.py+-v&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on)
+[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A+pie.py+%28-vvv+%7C+-vv+%7C+-v%29\n\nExample%3A\n++++pie.py+-v+-vv\n++++pie.py+-v+-v\n++++pie.py+-v&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
 
 then number of occurrences of the option will be counted. I.e.
 `args['-v']` will be `2` if program was invoked as
