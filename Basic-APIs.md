@@ -38,7 +38,7 @@ from docpie import docpie
 print(docpie(__doc__))
 ```
 
-[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A+prog+-h+%7C+--help\n%0D%0AThis+will+match+%60-h%60%2C+%60--help%60+first.+Note+%60-whatever%60+contains+%60-h%60&argv=-whatever&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
+[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A+prog+-h+%7C+--help%5Cn%0D%0AThis+will+match+%60-h%60%2C+%60--help%60+first.+Note+%60-whatever%60+contains+%60-h%60&argv=-whatever&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
 
 argv
 ----
@@ -78,7 +78,7 @@ handle it by yourself.
 See "Advanced Usage" if you want to customize the
 behavior.
 
-[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A+prog+-h+%7C+--help\n%0D%0A%60-whatever%60+will+give+you+an+error+when+%60help%3DFalse%60&argv=-whatever&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
+[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A+prog+-h+%7C+--help%5Cn%0D%0A%60-whatever%60+will+give+you+an+error+when+%60help%3DFalse%60&argv=-whatever&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
 
 ## version
 
@@ -91,7 +91,7 @@ it's not `None`, `docpie` will handle `-v` /
 See "Advanced Usage" if you want to customize the
 behavior.
 
-[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A+prog+--version+%7C+-v\n%0D%0A%60docpie%60+will+handle+%60-v%60+and+%60--version%60.+Note+%60-whatever%60+contains+%60-v%60&argv=-whatever&help=on&version=0.0.1&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
+[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A+prog+--version+%7C+-v%5Cn%0D%0A%60docpie%60+will+handle+%60-v%60+and+%60--version%60.+Note+%60-whatever%60+contains+%60-v%60&argv=-whatever&help=on&version=0.0.1&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
 
 name
 ----
@@ -118,7 +118,7 @@ from docpie import docpie
 print(docpie(__doc__, name="make.py"))
 ```
 
-[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A\n++++make.py+--config\n++++make.py+clear\n++++sudo+make.py+install&argv=clear&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&name=make.py&replace=on)
+[online demo \>\>](http://docpie.comes.today/try/?doc=Usage%3A%5Cn++++make.py+--config%5Cn++++make.py+clear%5Cn++++sudo+make.py+install&argv=clear&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&name=make.py&replace=on)
 
 -----------------------------------------------------
 

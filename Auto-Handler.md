@@ -124,8 +124,8 @@ import sys
 
 
 def moo_handler(pie, flag):
-    print("Alright you got me. I'm an Easter Egg.\n"
-          "You may use this program like this:\n")
+    print("Alright you got me. I'm an Easter Egg.%5Cn"
+          "You may use this program like this:%5Cn")
     print(pie.usage_text)
     print("")    # compatible python2 & python3
     print(pie.option_sections[''])
