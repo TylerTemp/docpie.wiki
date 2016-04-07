@@ -32,7 +32,7 @@ print(docpie(__doc__))
 ```
 
 
-[online demo >>](http://docpie.comes.today/try/?doc=Naval+Fate.\n\nUsage%3A\n++naval_fate+ship+new+%3Cname%3E...\n++naval_fate+ship+%3Cname%3E+move+%3Cx%3E+%3Cy%3E+[--speed%3D%3Ckn%3E]\n++naval_fate+ship+shoot+%3Cx%3E+%3Cy%3E\n++naval_fate+mine+%28set|remove%29+%3Cx%3E+%3Cy%3E+[--moored|--drifting]\n++naval_fate+-h+|+--help\n++naval_fate+-v+|+--version\n\nOptions%3A\n++-h+-%3F+--help+++++Show+this+screen.\n++-v+--version+++++Show+version.\n++--speed%3D%3Ckn%3E+++++Speed+in+knots.+[default%3A+10]\n++--moored+++++++++Moored+%28anchored%29+mine.\n++--drifting+++++++Drifting+mine.&argv=ship+Guardian+move+10+50+--speed%3D20&help=on&version=Naval+Fate+2.0&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
+[online demo >>](http://docpie.comes.today/try/?doc=Naval+Fate.%5Cn%5CnUsage%3A%5Cn++naval_fate+ship+new+%3Cname%3E...%5Cn++naval_fate+ship+%3Cname%3E+move+%3Cx%3E+%3Cy%3E+[--speed%3D%3Ckn%3E]%5Cn++naval_fate+ship+shoot+%3Cx%3E+%3Cy%3E%5Cn++naval_fate+mine+%28set|remove%29+%3Cx%3E+%3Cy%3E+[--moored|--drifting]%5Cn++naval_fate+-h+|+--help%5Cn++naval_fate+-v+|+--version%5Cn%5CnOptions%3A%5Cn++-h+-%3F+--help+++++Show+this+screen.%5Cn++-v+--version+++++Show+version.%5Cn++--speed%3D%3Ckn%3E+++++Speed+in+knots.+[default%3A+10]%5Cn++--moored+++++++++Moored+%28anchored%29+mine.%5Cn++--drifting+++++++Drifting+mine.&argv=ship+Guardian+move+10+50+--speed%3D20&help=on&version=Naval+Fate+2.0&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
 
 This example defines several usage patterns in "`Usage:`"
 section. Each pattern starts with the executable program name `
