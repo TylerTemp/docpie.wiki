@@ -2,6 +2,7 @@
 from docpie import docpie
 docpie(doc, argv=None, help=True, version=None
        stdopt=True, attachopt=True, attachvalue=True,
+       helpstyle = 'python',
        auto2dashes=True, name=None, case_sensitive=False,
        optionsfirst=False, appearedonly=False, extra={})
 ```

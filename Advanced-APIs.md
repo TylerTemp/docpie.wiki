@@ -2,10 +2,12 @@
 from docpie import docpie
 docpie(doc, argv=None, help=True, version=None,
        ...,
+       help_style='python',
        auto2dashes=True, name=None, case_sensitive=False,
        optionsfirst=False, appearedonly=False, namedoptions=False, extra={})
 ```
 
+*   `helpstyle`: how `docpie` should print the `__doc__` when
 *   `auto2dashes`: handling `--` command automatically
 *   `name`: see "Basic APIs" section
 *   `case_sensitive`: *depracated*
@@ -16,6 +18,45 @@ docpie(doc, argv=None, help=True, version=None,
 *   `extra`: See "Auto Handler" section
 
 **Note**: For these arguments, pass key-word value instead of positional value.
+
+## helpstyle
+
+type: `str`; default: `"python"`; avaliable: `"python"` (default), `"dedent"`, `"raw"`
+
+how should `docpie` print help message when got `-h/--help` or hit an
+error of an not-acceptable user input.
+
+*   `"python"`: format to python [PEP-257](https://www.python.org/dev/peps/pep-0257/)
+    docstring flavor. This is recommended because it can:
+
+    1.  remove unesseary empty line
+
+            docpie.docpie("""
+
+               Usage: prog [options]
+
+               Options:
+                 -a --all
+                 -h --help
+
+            """, argv=['prog', '--help'])
+
+            # Usage: prog [options]
+            #
+            # Options:
+            #   -a --all
+            #   -h --help
+            #
+
+    2.  pretty dedent(see example above)
+    3.  add linebreaker when docstring is not ends with linebreaker
+
+            >>> docpie.docpie('Usage: prog [-h]', argv=['prog', '-h'])
+            Usage: prog [-h]
+            $
+
+*   `"dedent"`: remove indent
+*   `"raw"`: print as-is
 
 ## auto2dashes
 
