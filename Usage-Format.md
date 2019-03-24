@@ -35,7 +35,7 @@ A multi usage patterns example may look like:
         my_program [options] (--either-this | --or-that)
         my_program [options] <repeatable-arg>...
 
-[try it >>](http://docpie.comes.today/try/?doc=Usage%3A+my_program%5Cn%5Cn%5CnThis+program+accepts+no+argument.&help=on&stdopt=on&attachopt=on&attachvalue=on&auto2dashes=on&replace=on)
+[online demo  >>](http://docpie.comes.today/try/?argvnofilestr=1%202&attachopt=on&attachvalue=on&auto2dashes=on&doc=%20%20%20%20Usage%3A%5Cn%20%20%20%20%20%20%20%20my_program%20%5Boptions%5D%20command%20%3Cargument%3E%20--option%5Cn%20%20%20%20%20%20%20%20my_program%20%5Boptions%5D%20%5Boptional-command%5D%20%28REQUIRED-ARGUMENT%29%5Cn%20%20%20%20%20%20%20%20my_program%20%5Boptions%5D%20%28--either-this%20%7C%20--or-that%29%5Cn%20%20%20%20%20%20%20%20my_program%20%5Boptions%5D%20%3Crepeatable-arg%3E...&help=on&replace=on&stdopt=on)
 
 When one usage pattern goes too long you can separate into several lines, but the following lines need to indent more:
 
